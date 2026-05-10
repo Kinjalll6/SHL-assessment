@@ -1,0 +1,5 @@
+[
+  {"role": "user", "content": "I need assessments for a hiring process."},
+  {"role": "assistant", "content": "What role are you hiring for, and what level is it?"},
+  {"role": "user", "content": "Hiring a mid-level Java developer, need cognitive and personality tests under 40 minutes."}
+]
